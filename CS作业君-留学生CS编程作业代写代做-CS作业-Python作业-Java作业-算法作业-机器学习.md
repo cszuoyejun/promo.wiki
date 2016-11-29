@@ -24,5 +24,14 @@
 
 本人为individual作业，非中介，绝对本人亲自完成，质量和速度有保证。无法高质量完成的项目绝对不接！
 
+为了节省时间，方便报价，询问时麻烦附上年级+课程名称，如：
+
+大三+Machine Learning 4771
+
+邮箱cszuoyejun@gmail.com
+
+微信扫二维码：
+![微信号](http://cszuoyejun.com/wp-content/uploads/2016/11/unnamed.jpg)
+
 网站：
 [唯一网站](http://cszuoyejun.com)
