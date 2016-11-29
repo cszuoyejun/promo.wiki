@@ -34,4 +34,4 @@
 ![微信号](http://cszuoyejun.com/wp-content/uploads/2016/11/unnamed.jpg)
 
 网站：
-[唯一网站](http://cszuoyejun.com)
+[唯一网站：CS作业君☞ cszuoyejun.com](http://cszuoyejun.com)
